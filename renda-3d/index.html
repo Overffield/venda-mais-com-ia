@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como fazer renda extra com impressão 3D</title>
+<meta name="description" content="Ebook prático: escolha um personalizado 3D que vende, calcule o preço completo por canal e valide com sinal de verdade em 14 dias.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pet:#0E2A2F;--lima:#C6F135;--coral:#FF5A3C;--creme:#FFF8EE;--graf:#1B1F23;--cinza:#5B6B70;--linha:#E5DDD0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--graf);background:var(--creme);line-height:1.6}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.12;color:var(--pet)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.kicker{font-family:Sora;font-weight:800;letter-spacing:2.4px;font-size:12px;text-transform:uppercase;color:var(--coral)}
+.cta{display:inline-block;background:var(--lima);color:var(--pet);font-family:Sora;font-weight:800;font-size:18px;text-decoration:none;padding:16px 30px;border-radius:14px;border:2px solid var(--pet);box-shadow:0 4px 0 var(--pet);transition:transform .12s}
+.cta:hover{transform:translateY(-2px)}
+.cta small{display:block;font-family:Manrope;font-weight:700;font-size:12.5px}
+.hero{background:var(--pet);color:var(--creme);padding:56px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.badge{display:inline-block;background:var(--lima);color:var(--pet);font-family:Sora;font-weight:800;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:99px}
+.hero h1{color:var(--creme);font-size:clamp(36px,5.4vw,58px);margin:18px 0 14px;letter-spacing:-.5px}
+.hero h1 .lima{color:var(--lima)}
+.hero .sub{font-size:19px;color:#DCE8DC;margin:0 0 26px;max-width:560px}
+.hero .proof{font-size:14px;color:#B9CBC9;margin-top:16px}
+.hero img{width:100%;border-radius:20px;display:block}
+.caption{font-size:12px;color:#9FB5B2;margin-top:8px;font-style:italic}
+section{padding:64px 0}
+section h2{font-size:clamp(27px,3.6vw,38px);margin:8px 0 14px}
+.lead{font-size:18px;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:#3c4749}
+.card .num{font-family:Sora;font-weight:800;font-size:30px;color:var(--pet)}
+.card .num span{color:var(--coral)}
+.dark{background:var(--pet);color:var(--creme)}
+.dark h2,.dark h3{color:var(--creme)}
+.dark .card{background:#12363d;border-color:#1e4a52}
+.dark .card p{color:#C9DAD7}
+ul.check{list-style:none;padding:0;margin:22px 0}
+ul.check li{padding:9px 0 9px 34px;position:relative;border-bottom:1px solid var(--linha);font-size:17px}
+ul.check li::before{content:"✓";position:absolute;left:0;top:7px;width:23px;height:23px;border-radius:7px;background:var(--lima);color:var(--pet);font-weight:800;text-align:center;line-height:23px;font-size:14px}
+ul.no li::before{content:"✕";background:#FFD9D1;color:#C23314}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:28px}
+.part{background:#fff;border:1px solid var(--linha);border-top:5px solid var(--lima);border-radius:14px;padding:18px}
+.part b{font-family:Sora;color:var(--pet);display:block;margin-bottom:6px}
+.part p{margin:0;font-size:14.5px;color:#3c4749}
+.price-box{background:#fff;border:2px solid var(--pet);border-radius:22px;padding:36px;max-width:640px;margin:34px auto 0;text-align:center;box-shadow:0 8px 0 var(--lima)}
+.price{font-family:Sora;font-weight:800;font-size:56px;color:var(--pet);line-height:1}
+.price small{font-size:18px;color:var(--cinza)}
+.guarantee{display:flex;gap:18px;align-items:flex-start;background:#F2F7F4;border:1px solid var(--linha);border-radius:16px;padding:24px;max-width:760px;margin:30px auto 0}
+.guarantee .seal{flex:0 0 74px;height:74px;border-radius:50%;background:var(--pet);color:var(--lima);font-family:Sora;font-weight:800;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;padding:8px}
+details{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{font-family:Sora;font-weight:700;color:var(--pet);cursor:pointer;font-size:17px}
+details p{margin:10px 0 2px;color:#3c4749}
+.honest{background:#FFF1EC;border-left:5px solid var(--coral);border-radius:12px;padding:20px 24px;max-width:820px}
+footer{background:var(--pet);color:#B9CBC9;padding:38px 0;font-size:13.5px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(14,42,47,.96);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:14px;z-index:10}
+.sticky b{color:var(--creme);font-family:Sora}
+.sticky .cta{padding:11px 18px;font-size:15px;box-shadow:none}
+@media(max-width:820px){.hero .grid,.two{grid-template-columns:1fr}.sticky{display:flex}body{padding-bottom:72px}section{padding:46px 0}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap grid">
+  <div>
+    <span class="badge">Mesmo sem experiência · do zero à primeira venda</span>
+    <h1>COMO FAZER<br>RENDA EXTRA<br><span class="lima">COM IMPRESSÃO 3D</span></h1>
+    <p class="sub">Aprenda <strong>em quais plataformas vender</strong>, <strong>onde divulgar</strong> e <strong>como começar mesmo quem nunca teve experiência</strong> — para presente personalizado, empresa local, reposição, sazonal, feira e arquivo digital.</p>
+    <a class="cta" href="https://pay.kiwify.com.br/9vImFyF">Quero o ebook por R$ 37<small>pagamento único · Pix e parcelamento: conferir no checkout · garantia de 7 dias</small></a>
+    <p class="proof">Ebook de 297 páginas + 6 projetos guiados reproduzíveis + módulo completo de bonecos em 10 etapas + pack de materiais (planilhas, catálogo de 100 oportunidades, prompts, plano de 30 dias e arquivos de treino).</p>
+  </div>
+  <figure style="margin:0"><img src="https://aws-assets.kiwify.com.br/xzXOKvty63lmYHy/capa-premium_e8c1a97bd5d4204ce58f0b87ae857475.jpg" alt="Boneco colecionável estilo pop em primeiro plano, com impressora 3D, troféu, medalha, chaveiros e caixa de envio na bancada">
+  <figcaption class="caption">Imagem ilustrativa gerada para este ebook — não é foto de peça ou pedido real.</figcaption></figure>
+</div></header>
+
+<section><div class="wrap">
+  <div class="kicker">A dor, sem maquiagem</div>
+  <h2>Você não tem problema de impressora.<br>Você tem problema de ordem.</h2>
+  <p class="lead">A sequência que trava quase todo mundo: compra a máquina em promoção, baixa um arquivo bonito, anuncia igual a mil pessoas, chuta o preço copiando o mais barato — e descobre depois que taxa, embalagem, falha e suas horas comeram a margem. A impressora vira enfeite caro, e a conclusão errada é “cheguei tarde”.</p>
+  <div class="cards">
+    <div class="card"><div class="num">“O que eu <span>vendo</span>?”</div><p>Arquivo bonito não é produto. Produto é ocasião + comprador + licença limpa + algo que você consegue produzir repetido.</p></div>
+    <div class="card"><div class="num">“Quanto eu <span>cobro</span>?”</div><p>“Filamento vezes três” ignora o item que manda na conta: o seu tempo. E o mesmo preço em todo canal doa a taxa no canal caro.</p></div>
+    <div class="card"><div class="num">“Será que <span>alguém paga</span>?”</div><p>Elogio de parente não valida nada. Quem valida é sinal pago por quem não é sua família, dentro de limiares escritos antes.</p></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="kicker" style="color:var(--lima)">O método P.C.V.E.</div>
+  <h2>Quatro portões. Você só avança quando cumpre o critério.</h2>
+  <div class="cards">
+    <div class="card"><h3>P — Produto</h3><p>3 ocasiões mapeadas, 3 produtos pontuados na matriz (mínimo 24/40), 1 escolhido, licença documentada e peça-prova real fotografada.</p></div>
+    <div class="card"><h3>C — Conta</h3><p>Custo completo com suas horas pagas, preço mínimo, preço por canal (direto, Shopee, Mercado Livre, TikTok Shop, Amazon, Etsy e mais) e cardápio em 3 níveis.</p></div>
+    <div class="card"><h3>V — Validação</h3><p>Teste de 14 dias com amostra mínima e limiares para continuar, ajustar ou matar o produto — antes de estoque e de gasto grande.</p></div>
+    <div class="card"><h3>E — Escala</h3><p>Fila, capacidade honesta, prazo declarado e plano de 30/60/90 dias. Segunda impressora só com conta de gargalo, não com empolgação.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <div class="kicker">O que você recebe</div>
+    <h2>Para executar, não para colecionar PDF</h2>
+    <ul class="check">
+      <li><strong>Ebook completo (297 páginas, formato 170×240 mm para leitura no celular, sumário clicável):</strong> 22 capítulos em 5 partes + 6 projetos guiados reproduzíveis + módulo especial do boneco estilo pop em 10 etapas (cap. 9–10) + 13 apêndices, exercício e checklist em cada capítulo.</li>
+      <li><strong>Pack de materiais premium:</strong> calculadora de precificação (custo completo com IA/consumíveis/falha corrigida, preço por canal — direto/link, Shopee, Mercado Livre, TikTok Shop, Amazon, Magalu, Etsy e loja própria —, modo MEI e meta pela sobra real), planilha de gestão de pedidos/lucros/caixa, catálogo de 100 oportunidades, biblioteca de prompts de bonecos, modelos de anúncios e mensagens, guia de ferramentas/fornecedores, plano de execução de 30 dias e arquivos de treino próprios (STL/SVG com licença declarada).</li>
+      <li><strong>Checklist imprimível da bancada:</strong> antes de comprar, anunciar, aceitar encomenda, enviar e na revisão mensal.</li>
+      <li><strong>Conta aberta de verdade, em produtos variados:</strong> boneco de R$ 249,90 na conta-âncora fechada — sobra de ≈ R$ 68,00 com 4,5 h humanas, com IA, consumíveis, prévia e imposto em cenário declarado, antes de anúncio, frete e devolução, lote de medalhas B2B e peça de reposição destrinchados linha a linha no capítulo 11, custo detalhado em cada um dos 6 projetos guiados — e mais 10 contas no Apêndice A.</li>
+      <li><strong>Lista numerada de 36 produtos e ocasiões</strong> (Apêndice M) com família, comprador, canal natural, faixa de preço de referência e risco — para pontuar na matriz, sem promessa de que vende sozinho.</li>
+      <li><strong>Materiais, calibração e fontes de modelo:</strong> tabela de filamentos e resinas, calibração mínima vendável, reanimação de impressora parada e licença de cada fonte de modelo (Printables, Thingiverse, MakerWorld, Cults3D, MyMiniFactory).</li>
+      <li><strong>Scripts e políticas prontos:</strong> atendimento, sinal de 50%, prévia, limite de alteração, envio e devolução.</li>
+      <li><strong>Plano de 14 dias de validação + 30/60/90 dias</strong> com critério escrito para continuar, corrigir ou matar.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="kicker">Transparência</div>
+    <h2>O que este ebook <em>não</em> é</h2>
+    <ul class="check no">
+      <li>Não é biblioteca de arquivos STL nem curso de modelagem.</li>
+      <li>Não promete renda, “primeira venda em 7 dias” nem valor mensal.</li>
+      <li>Não tem depoimento inventado, print de faturamento ou case de aluno.</li>
+      <li>Não ensina a copiar personagem ou marca famosa — licença limpa é capítulo inteiro.</li>
+      <li>Não inclui vídeo, correção individual, comunidade, biblioteca de arquivos de terceiros nem certificado. É leitura orientada + projetos guiados + exercício + pack de materiais.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="kicker">Por dentro</div>
+  <h2>Cinco partes, na ordem do trabalho real</h2>
+  <div class="parts">
+    <div class="part"><b>I · Produto antes da máquina</b><p>Mapa honesto, ocasiões que pagam, matriz de produto e licença limpa (cap. 1–4).</p></div>
+    <div class="part"><b>II · Máquina e produção</b><p>FDM × resina, materiais, kit completo, fontes de modelo e licença, edição, calibração, QC e foto (cap. 5–8).</p></div>
+    <div class="part"><b>Projetos guiados 1–5</b><p>Chaveiros em lote, placa com logo e Pix, organizador sob medida, medalhas e troféu — passo a passo, configurações, custo detalhado e erros que reprovam.</p></div>
+    <div class="part"><b>Módulo especial · Boneco estilo pop</b><p>10 etapas: foto e briefing, arte com IA e prompts, vistas, modelo 3D com licença, correção de malha, bases, impressão, pintura, casal/família/pet e venda (cap. 9–10) + Projeto 6 integrador — um módulo completo dentro do conjunto, não o livro inteiro.</p></div>
+    <div class="part"><b>III · Conta certa</b><p>Custo completo, lucro por hora, preço por canal, meta e payback (cap. 11–13).</p></div>
+    <div class="part"><b>IV · Venda</b><p>Oferta e anúncio, onde divulgar, entrada e configuração em cada plataforma do mapa, atendimento com sinal e prévia, envio e devolução (cap. 14–17).</p></div>
+    <div class="part"><b>V · Validação, repetição e escala</b><p>Teste de 14 dias, fila e capacidade, plano 30/60/90, erros que matam a margem (cap. 18–22).</p></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <div class="kicker" style="color:var(--lima)">Para quem é</div>
+  <h2>Três situações, um mesmo caminho</h2>
+  <div class="cards">
+    <div class="card"><h3>Ainda não comprou</h3><p>Escolha o produto provisório antes da compra e só então decida tecnologia e investimento total — com payback em cenário conservador.</p></div>
+    <div class="card"><h3>Impressora parada</h3><p>Use a máquina que você já tem: matriz de produto, peça-prova, conta completa e validação com sinal. Sem comprar nada novo para começar.</p></div>
+    <div class="card"><h3>Vende, mas não sobra</h3><p>Comece pela conta: custo completo, preço por canal e revisão de catálogo — matar, virar kit, subir preço ou migrar de canal.</p></div>
+  </div>
+  <p style="color:#C9DAD7;max-width:760px">Ritmo realista: 5 a 7 horas por semana. Do zero até a oferta publicada e testada, conte de 8 a 12 semanas de execução. Quem promete atalho sem conta está vendendo a ilusão que este ebook desmonta.</p>
+</div></section>
+
+<section id="preco"><div class="wrap">
+  <div class="kicker" style="text-align:center">Investimento</div>
+  <h2 style="text-align:center">Menos que um rolo de filamento.<br>Para não errar a compra da máquina inteira.</h2>
+  <div class="price-box">
+    <p style="margin:0;font-family:Sora;font-weight:700;color:var(--pet)">Como fazer renda extra com impressão 3D — ebook + projetos guiados + pack de materiais</p>
+    <p class="price"><small>R$</small> 37</p>
+    <p style="color:var(--cinza);margin:6px 0 22px">pagamento único · Pix, parcelamento e condições de acesso: <strong>conferir no checkout</strong> antes de finalizar</p>
+    <a class="cta" href="https://pay.kiwify.com.br/9vImFyF">Quero começar pela conta certa</a>
+    <p style="font-size:13.5px;color:var(--cinza);margin:18px 0 0">O ebook de 297 páginas + pack de materiais premium + checklist + scripts e fichas editáveis custa R$ 37. No checkout você pode adicionar, se quiser, o <strong>Pack de Organização 3D por +R$ 19,90</strong>; depois da compra, uma oferta opcional do <strong>Personalizados que Vendem por R$ 67</strong> pode ser apresentada. Nada opcional é cobrado sem o seu aceite.</p>
+    <p style="font-size:13.5px;color:var(--cinza);margin:10px 0 0"><strong>Suporte de compra e acesso:</strong> overtechsolutions@hotmail.com. É por esse canal que você pede reembolso dentro da garantia ou ajuda se o arquivo não chegar.</p>
+  </div>
+  <div class="guarantee">
+    <div class="seal">7 DIAS<br>DE GARANTIA</div>
+    <div><strong style="font-family:Sora;color:var(--pet)">Leia, faça a conta, decida sem risco.</strong>
+    <p style="margin:6px 0 0">Se em até 7 dias você concluir que o ebook não é para o seu momento, peça o reembolso pelo canal de suporte indicado acima e devolvemos o valor. Sem formulário de justificativa e sem letra miúda.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="max-width:820px">
+  <div class="kicker">Perguntas frequentes</div>
+  <h2>Antes de clicar, sem letra miúda</h2>
+  <details><summary>Preciso já ter impressora?</summary><p>Não. O método começa pelo produto: você escolhe e pontua o personalizado, valida a conta e só depois decide tecnologia e investimento. Se já tem impressora parada, o ebook mostra por onde retomar sem comprar nada novo.</p></details>
+  <details><summary>Isso garante renda extra?</summary><p>Não — e desconfie de quem garante. O ebook entrega decisão, conta e teste: 1 produto escolhido por matriz, preço mínimo por canal calculado e validação de 14 dias com limiares. Quem executa descobre se o produto, na sua cidade e canal, merece a próxima hora.</p></details>
+  <details><summary>Serve para quem quer vender boneco personalizado por foto?</summary><p>Sim: o boneco tem módulo próprio completo dentro do livro (capítulos 9 e 10, em 10 etapas), com roteiro de foto, prompts de arte, modelo 3D com licença, correção de malha, bases, impressão, pintura, casal/família/pet, adicionais precificados — e o Projeto 6, que executa o boneco inteiro com conta fechada. E se o seu produto for outro — medalha para empresa, reposição, organizador, sazonal — os capítulos gerais ensinam conta, canal, divulgação e validação dele também. Sem usar marca ou personagem licenciado: design próprio ou licenciado por você.</p></details>
+  <details><summary>A planilha está incluída ou é paga à parte?</summary><p>Estão incluídos nos R$ 37: o pack de materiais premium (calculadora de precificação por canal, gestão de pedidos/lucros/caixa, catálogo de 100 oportunidades, prompts, modelos de anúncio/mensagem, guia de ferramentas, plano de 30 dias, arquivos de treino STL/SVG) e o checklist imprimível de bancada. O Pack de Organização 3D é opcional no checkout e não é necessário para usar o ebook.</p></details>
+  <details><summary>Em quanto tempo vejo resultado?</summary><p>Depende da execução, não da leitura. No ritmo de 5–7 h/semana, o plano leva de 8 a 12 semanas até a oferta testada, incluindo os 14 dias de validação. O ebook marca o critério de cada etapa para você saber se está avançando ou só se ocupando.</p></details>
+  <details><summary>Preciso saber modelar em 3D?</summary><p>Não para começar. O capítulo 7 cobre as fontes de modelo com licença limpa e as edições que criam o personalizado (nome, texto, base, logo, escala). Modelagem do zero é especialização posterior, não pré-requisito.</p></details>
+  <details><summary>Como recebo e em que formato?</summary><p>Você recebe o ebook em PDF (297 páginas em formato 170×240 mm, sumário clicável — lê no celular, tablet ou computador), o pack de materiais (planilhas em Excel, guias editáveis e arquivos de treino) e o checklist em PDF para imprimir. Forma de entrega, prazo de acesso e re-download: <strong>conferir no checkout</strong> antes de finalizar a compra.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional a partir da compra: peça o reembolso pelo canal de suporte indicado nesta página e devolvemos o valor integral.</p></details>
+  <p style="text-align:center;margin-top:34px"><a class="cta" href="https://pay.kiwify.com.br/9vImFyF">Quero o Como fazer renda extra com impressão 3D por R$ 37</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong style="color:var(--creme)">Como fazer renda extra com impressão 3D</strong> · Produto antes da máquina. Conta antes do anúncio. Sinal antes do estoque.</p>
+  <p>Este produto não garante renda, venda ou prazo de retorno. Exemplos numéricos são contas com premissas declaradas, não resultados de alunos. Preços de equipamentos e taxas de marketplace citados são referências de dezembro de 2026 e devem ser reconfirmados nas fontes oficiais. Imagens da página e do ebook são ilustrações geradas para este produto — não retratam peças, clientes ou resultados reais. Nenhuma marca de terceiros é afiliada a este ebook.</p>
+</div></footer>
+
+<div class="sticky"><b>Como fazer renda extra com impressão 3D · R$ 37</b><a class="cta" href="https://pay.kiwify.com.br/9vImFyF">Quero o ebook</a></div>
+<script>
+(function(){var q=new URLSearchParams(location.search);var keep=[];q.forEach(function(v,k){if(k.indexOf('utm_')===0||k==='fbclid')keep.push(k+'='+encodeURIComponent(v));});if(!keep.length)return;document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){a.href+=(a.href.indexOf('?')>-1?'&':'?')+keep.join('&');});})();
+</script>
+</body>
+</html>
